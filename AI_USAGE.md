@@ -45,7 +45,20 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
+### Entrada 001 · Lab 1 · Onboarding
+
 ---
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-02 |
+| Herramienta |Open router|
+| Nivel de autonomía | 1 operador |
+| Para qué se usó | Clasificar reclamos|
+| Qué hizo la IA | Comparo modelos para identificar cual es más óptimo|
+| Qué hubo que corregir o rehacer | nada|
+| Cómo se verificó | prueba|
+| Qué decisión fue propia | Elegir el modelo final |
+| Commit o PR | |
 
 ## Resumen por laboratorio
 
